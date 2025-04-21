@@ -18,6 +18,7 @@
 
 ### Vanilla JavaScript
 * Developer Mozilla, https://developer.mozilla.org/en-US/docs/Web/JavaScript
+* JavaScript for Beginner, Tutorial https://www.youtube.com/playlist?list=PL4cUxeGkcC9i9Ae2D9Ee1RvylH38dKuET
 
 ## Sensoren
 * Audio  https://editor.p5js.org/hzuellig/sketches/LtfWjKZr7 
